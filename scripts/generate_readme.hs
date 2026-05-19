@@ -29,13 +29,15 @@ getImages = map T.pack . L.sort . filter isImage <$> Dir.listDirectory "."
   where
     isImage :: String -> Bool
     isImage file =
-      snd (splitExtension file) `elem` ["webp", "jpg", "png", "tiff", "heic"]
+      snd (splitExtension file) `elem` [".webp", ".jpg", ".jpeg", ".png", ".tiff", ".heic"]
 
 main :: IO ()
 main = do
-  gen <- T.intercalate "\n\n\n" . map imageMarkdown <$> getImages
+  images <- getImages
+  let gen = T.intercalate "\n\n\n" . map imageMarkdown $ images
   (keepMD, _) <- T.breakOn "---" <$> T.readFile "README.md"
   T.writeFile "README.md" (keepMD <> "---\n\n" <> gen)
+  T.putStrLn $ "Generated " <> T.pack (show $ length images) <> " image links"
 
 
 -- Utility funcs
