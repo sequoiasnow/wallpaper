@@ -4,6 +4,19 @@ This is a randomly curated collection of wallpapers, largely pulled from
 other wallpaper repos much more organized and themed than this one. Perhaps
 one day such theming will appear here as well, but we shall see.
 
+## Usage
+
+Wallpapers can be changed an used via the scripts found
+[here](https://github.com/sequoiasnow/dotfiles/tree/main/dot_config/scripts)
+
+To automatically regenerate this file with updated image links run
+
+```bash
+runghc scripts/generate_readme.md
+```
+
+or add the above code to `.git/hooks/pre-commit`
+
 ---
 
 ### [A Peaceful Alien Civilization In A Futuristic City Rv04w4cvhfeer2jy](a-peaceful-alien-civilization-in-a-futuristic-city-rv04w4cvhfeer2jy.webp)
