@@ -12,7 +12,7 @@ Wallpapers can be changed an used via the scripts found
 To automatically regenerate this file with updated image links run
 
 ```bash
-runghc scripts/generate_readme.md
+runghc scripts/generate_readme.hs
 ```
 
 or add the above code to `.git/hooks/pre-commit`
@@ -215,6 +215,10 @@ or add the above code to `.git/hooks/pre-commit`
 ![Oil Paint Like River Delta](oil-paint-like-river-delta.png)
 
 
+### [Oil Painting Ship Future City Red](oil-painting-ship-future-city-red.png)
+![Oil Painting Ship Future City Red](oil-painting-ship-future-city-red.png)
+
+
 ### [Q7bihmkov1lg1](q7bihmkov1lg1.png)
 ![Q7bihmkov1lg1](q7bihmkov1lg1.png)
 
@@ -321,3 +325,135 @@ or add the above code to `.git/hooks/pre-commit`
 
 ### [Work Apocalypse Digital Art](work-apocalypse-digital-art.jpg)
 ![Work Apocalypse Digital Art](work-apocalypse-digital-art.jpg)
+
+
+### [Wp4860365](wp4860365.jpg)
+![Wp4860365](wp4860365.jpg)
+
+
+### [Wp4939867](wp4939867.jpg)
+![Wp4939867](wp4939867.jpg)
+
+
+### [Wp5865648](wp5865648.jpg)
+![Wp5865648](wp5865648.jpg)
+
+
+### [Wp5865653](wp5865653.png)
+![Wp5865653](wp5865653.png)
+
+
+### [Wp5865709](wp5865709.jpg)
+![Wp5865709](wp5865709.jpg)
+
+
+### [Wp5898335](wp5898335.jpg)
+![Wp5898335](wp5898335.jpg)
+
+
+### [Wp6026297](wp6026297.jpg)
+![Wp6026297](wp6026297.jpg)
+
+
+### [Wp6376206](wp6376206.jpg)
+![Wp6376206](wp6376206.jpg)
+
+
+### [Wp6376416](wp6376416.jpg)
+![Wp6376416](wp6376416.jpg)
+
+
+### [Wp6757554](wp6757554.jpg)
+![Wp6757554](wp6757554.jpg)
+
+
+### [Wp6990383](wp6990383.jpg)
+![Wp6990383](wp6990383.jpg)
+
+
+### [Wp7346795](wp7346795.jpg)
+![Wp7346795](wp7346795.jpg)
+
+
+### [Wp7448034](wp7448034.jpg)
+![Wp7448034](wp7448034.jpg)
+
+
+### [Wp7448037](wp7448037.jpg)
+![Wp7448037](wp7448037.jpg)
+
+
+### [Wp7448044](wp7448044.jpg)
+![Wp7448044](wp7448044.jpg)
+
+
+### [Wp7448058](wp7448058.jpg)
+![Wp7448058](wp7448058.jpg)
+
+
+### [Wp7448059](wp7448059.jpg)
+![Wp7448059](wp7448059.jpg)
+
+
+### [Wp7448084](wp7448084.jpg)
+![Wp7448084](wp7448084.jpg)
+
+
+### [Wp7448087](wp7448087.jpg)
+![Wp7448087](wp7448087.jpg)
+
+
+### [Wp7448094](wp7448094.jpg)
+![Wp7448094](wp7448094.jpg)
+
+
+### [Wp7448150](wp7448150.jpg)
+![Wp7448150](wp7448150.jpg)
+
+
+### [Wp7448172](wp7448172.jpg)
+![Wp7448172](wp7448172.jpg)
+
+
+### [Wp7448201](wp7448201.jpg)
+![Wp7448201](wp7448201.jpg)
+
+
+### [Wp7448231](wp7448231.jpg)
+![Wp7448231](wp7448231.jpg)
+
+
+### [Wp7448271](wp7448271.jpg)
+![Wp7448271](wp7448271.jpg)
+
+
+### [Wp7448276](wp7448276.jpg)
+![Wp7448276](wp7448276.jpg)
+
+
+### [Wp7448301](wp7448301.jpg)
+![Wp7448301](wp7448301.jpg)
+
+
+### [Wp7448320](wp7448320.jpg)
+![Wp7448320](wp7448320.jpg)
+
+
+### [Wp7448376](wp7448376.jpg)
+![Wp7448376](wp7448376.jpg)
+
+
+### [Wp7448380](wp7448380.jpg)
+![Wp7448380](wp7448380.jpg)
+
+
+### [Wp7448448](wp7448448.jpg)
+![Wp7448448](wp7448448.jpg)
+
+
+### [Wp7448455](wp7448455.jpg)
+![Wp7448455](wp7448455.jpg)
+
+
+### [Wp7448471](wp7448471.jpg)
+![Wp7448471](wp7448471.jpg)
